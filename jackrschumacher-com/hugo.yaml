@@ -50,7 +50,7 @@ params:
     # message: This site has recently been migrated to Hugo. Report issues [here](https://github.com/jackrschumacher/website/issues)
   footer:
     enable: true
-    displayCopyright: true
+    displayCopyright: false
     displayPoweredBy: false
     width: normal
   blog:
